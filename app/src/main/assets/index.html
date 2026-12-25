@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+<title>SatFinder PRO</title>
+<link rel="stylesheet" href="style.css?v=9"/>
+</head>
+<body>
+<div class="app">
+
+<header class="top">
+  <div class="top-sat" id="topSatName">—</div>
+  <div class="top-brand"><span class="logo">◆</span> SatFinder <b>PRO</b></div>
+  <div class="top-conn" id="connArea">
+    <span class="dot" id="connDot"></span>
+    <span id="connLabel">غير متصل</span>
+    <button type="button" id="btnSettings" class="gear">⚙</button>
+  </div>
+</header>
+
+<div class="board">
+  <!-- RIGHT in RTL = controls (visually left on screen in LTR terms - RTL puts first column on right) -->
+  <!-- In RTL grid, first column is on the RIGHT. User wants controls on LEFT of screen.
+       So order: meters | gauge | controls  so in RTL: controls appear on left -->
+  <section class="col meters" id="metersPanel">
+    <div class="mcard">
+      <div class="mhead"><span>📶</span><span class="mn">قوة الإشارة</span><span class="mv" id="sVal">0%</span></div>
+      <div class="mbar"><i id="sBar"></i></div>
+    </div>
+    <div class="mcard">
+      <div class="mhead"><span>📈</span><span class="mn">SNR</span><span class="mv" id="snrVal">— dB</span></div>
+      <div class="mbar"><i id="snrBar" class="snr"></i></div>
+    </div>
+    <div class="mcard">
+      <div class="mhead"><span>🛡</span><span class="mn">BER</span><span class="mv" id="berVal">—</span></div>
+      <div class="mbar"><i id="berBar" class="ber"></i></div>
+    </div>
+    <div class="mcard">
+      <div class="mhead"><span>🎯</span><span class="mn">AGC</span><span class="mv" id="agcVal">—</span></div>
+      <div class="mbar"><i id="agcBar" class="agc"></i></div>
+    </div>
+    <div class="results hidden" id="resultsBlock">
+      <div class="rhead"><span>النتائج</span><span class="badge" id="foundCount">0</span></div>
+      <div class="rlist" id="resultsList"></div>
+      <div class="rprog"><div class="rtrack"><div id="progFill"></div></div><span id="progText">0%</span></div>
+    </div>
+  </section>
+
+  <section class="col gauge">
+    <div class="gwrap">
+      <svg viewBox="0 0 220 220">
+        <defs>
+          <linearGradient id="gg" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#ef4444"/>
+            <stop offset="30%" stop-color="#f97316"/>
+            <stop offset="50%" stop-color="#eab308"/>
+            <stop offset="70%" stop-color="#22c55e"/>
+            <stop offset="100%" stop-color="#3b82f6"/>
+          </linearGradient>
+        </defs>
+        <circle cx="110" cy="110" r="88" fill="none" stroke="#152238" stroke-width="16"
+          stroke-dasharray="414.7 553" transform="rotate(135 110 110)" stroke-linecap="round"/>
+        <circle id="gaugeArc" cx="110" cy="110" r="88" fill="none" stroke="url(#gg)" stroke-width="16"
+          stroke-dasharray="414.7 553" stroke-dashoffset="414.7"
+          transform="rotate(135 110 110)" stroke-linecap="round"/>
+      </svg>
+      <div class="gmid">
+        <div class="gt">جودة الإشارة</div>
+        <div class="gv" id="qValue">0%</div>
+        <div class="glock unlocked" id="lockBadge">🔓 NO LOCK</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="col controls">
+    <div class="row satrow">
+      <select id="satSelect"></select>
+    </div>
+    <div class="row">
+      <span class="lbl">التردد</span>
+      <div class="val"><input type="number" id="freqInput" value="11938"/><span>MHz</span></div>
+    </div>
+    <div class="row">
+      <span class="lbl">معدل الترميز</span>
+      <div class="val"><input type="number" id="srInput" value="27500"/><span>KS/s</span></div>
+    </div>
+    <div class="row">
+      <span class="lbl">الاستقطاب</span>
+      <div class="val">
+        <select id="polSelect">
+          <option value="H">H (أفقي)</option>
+          <option value="V" selected>V (عمودي)</option>
+        </select>
+      </div>
+    </div>
+    <div class="row">
+      <span class="lbl">إعدادات اللان</span>
+      <div class="val">
+        <select id="lnbType">
+          <option>Universal</option>
+          <option>Single</option>
+          <option>Wideband</option>
+          <option>C-Band</option>
+        </select>
+      </div>
+    </div>
+    <div class="row">
+      <span class="lbl">الدايزك</span>
+      <div class="val">
+        <select id="diseqc">
+          <option value="None">None</option>
+          <option value="DiSEqC">DiSEqC</option>
+          <option value="Port 1">Port 1</option>
+          <option value="Port 2">Port 2</option>
+          <option value="Port 3">Port 3</option>
+          <option value="Port 4">Port 4</option>
+        </select>
+      </div>
+    </div>
+    <div class="row">
+      <span class="lbl">من تردد</span>
+      <div class="val"><input type="number" id="startFreq" value="10700"/><span>MHz</span></div>
+    </div>
+    <div class="row">
+      <span class="lbl">إلى تردد</span>
+      <div class="val"><input type="number" id="endFreq" value="12750"/><span>MHz</span></div>
+    </div>
+    <div class="row">
+      <span class="lbl">خطوة</span>
+      <div class="val"><input type="number" id="stepFreq" value="10"/><span>MHz</span></div>
+    </div>
+    <div class="row">
+      <span class="lbl">نمط SR</span>
+      <div class="val">
+        <select id="srMode">
+          <option value="feeds">فيدات (منخفض)</option>
+          <option value="common" selected>شائع + فيدات</option>
+          <option value="full">شامل (أبطأ)</option>
+          <option value="custom">مخصص</option>
+        </select>
+      </div>
+    </div>
+    <div class="row">
+      <span class="lbl">SR</span>
+      <div class="val"><input type="text" id="srsInput" value="27500,22000,30000,35000,20000,15000,10000,4000,5000,6000,6666,7200,7500,8000,8333,9000,10000,12000,13333,15000,16000,18000,20000"/><span></span></div>
+    </div>
+    <div class="row">
+      <span class="lbl">الاستقطاب</span>
+      <div class="val">
+        <select id="scanPols">
+          <option value="H,V">H و V</option>
+          <option value="H">H فقط</option>
+          <option value="V">V فقط</option>
+        </select>
+      </div>
+    </div>
+    <div class="btns">
+      <button type="button" class="b1" id="btnTune">ضبط ومراقبة</button>
+      <button type="button" class="b2" id="btnSearch">مسح الترددات 402</button>
+      <button type="button" class="b3 hidden" id="btnStop">إيقاف</button>
+    </div>
+  </section>
+</div>
+</div>
+
+<div class="modal hidden" id="connModal">
+  <div class="mbox">
+    <h3>الاتصال بالرسيفر</h3>
+    <p style="color:#7b8ca8;font-size:11px;margin-top:8px">يتم اكتشاف الريسيفر تلقائياً على الشبكة المحلية — TCP 20000</p>
+    <input type="hidden" id="hostInput" value=""/>
+    <input type="hidden" id="portInput" value="20000"/>
+    <div class="mbtns">
+      <button type="button" class="b1" id="btnConnect">اتصال</button>
+      <button type="button" class="b0" id="btnDisconnect">قطع</button>
+      <button type="button" class="b0" id="btnCloseModal">إغلاق</button>
+    </div>
+    <p id="deviceInfo"></p>
+  </div>
+</div>
+
+<script src="app.js?v=402ui"></script>
+</body>
+</html>

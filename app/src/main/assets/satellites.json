@@ -1,0 +1,674 @@
+[
+  {
+    "SatName": "Nilesat",
+    "SatIndex": 0,
+    "SatAngle": 70,
+    "SatDir": 1,
+    "display_angle": 7.0
+  },
+  {
+    "SatName": "Amos 2/3",
+    "SatIndex": 1,
+    "SatAngle": 40,
+    "SatDir": 1,
+    "display_angle": 4.0
+  },
+  {
+    "SatName": "Thor 5/6",
+    "SatIndex": 2,
+    "SatAngle": 8,
+    "SatDir": 1,
+    "display_angle": 0.8
+  },
+  {
+    "SatName": "Bulgariasat",
+    "SatIndex": 3,
+    "SatAngle": 19,
+    "SatDir": 0,
+    "display_angle": 1.9
+  },
+  {
+    "SatName": "Eutelsat 3C",
+    "SatIndex": 4,
+    "SatAngle": 30,
+    "SatDir": 0,
+    "display_angle": 3.0
+  },
+  {
+    "SatName": "Astra 4A",
+    "SatIndex": 5,
+    "SatAngle": 49,
+    "SatDir": 0,
+    "display_angle": 4.9
+  },
+  {
+    "SatName": "Eutelsat 7A",
+    "SatIndex": 6,
+    "SatAngle": 70,
+    "SatDir": 0,
+    "display_angle": 7.0
+  },
+  {
+    "SatName": "Eutelsat 9A",
+    "SatIndex": 7,
+    "SatAngle": 90,
+    "SatDir": 0,
+    "display_angle": 9.0
+  },
+  {
+    "SatName": "Eutelsat 10A",
+    "SatIndex": 8,
+    "SatAngle": 100,
+    "SatDir": 0,
+    "display_angle": 10.0
+  },
+  {
+    "SatName": "Hotbird",
+    "SatIndex": 9,
+    "SatAngle": 130,
+    "SatDir": 0,
+    "display_angle": 13.0
+  },
+  {
+    "SatName": "Eutelsat 16A",
+    "SatIndex": 10,
+    "SatAngle": 160,
+    "SatDir": 0,
+    "display_angle": 16.0
+  },
+  {
+    "SatName": "Astra1",
+    "SatIndex": 11,
+    "SatAngle": 192,
+    "SatDir": 0,
+    "display_angle": 19.2
+  },
+  {
+    "SatName": "Eutelsat 21A",
+    "SatIndex": 12,
+    "SatAngle": 216,
+    "SatDir": 0,
+    "display_angle": 21.6
+  },
+  {
+    "SatName": "Astra 3A/3B",
+    "SatIndex": 13,
+    "SatAngle": 235,
+    "SatDir": 0,
+    "display_angle": 23.5
+  },
+  {
+    "SatName": "Badr",
+    "SatIndex": 14,
+    "SatAngle": 260,
+    "SatDir": 0,
+    "display_angle": 26.0
+  },
+  {
+    "SatName": "Arabsat 5A",
+    "SatIndex": 15,
+    "SatAngle": 305,
+    "SatDir": 0,
+    "display_angle": 30.5
+  },
+  {
+    "SatName": "Astra 1G",
+    "SatIndex": 16,
+    "SatAngle": 315,
+    "SatDir": 0,
+    "display_angle": 31.5
+  },
+  {
+    "SatName": "Eutelsat36A/B",
+    "SatIndex": 17,
+    "SatAngle": 360,
+    "SatDir": 0,
+    "display_angle": 36.0
+  },
+  {
+    "SatName": "Hellas Sat 2",
+    "SatIndex": 18,
+    "SatAngle": 390,
+    "SatDir": 0,
+    "display_angle": 39.0
+  },
+  {
+    "SatName": "Express",
+    "SatIndex": 19,
+    "SatAngle": 400,
+    "SatDir": 0,
+    "display_angle": 40.0
+  },
+  {
+    "SatName": "Turksat2/3/4A",
+    "SatIndex": 20,
+    "SatAngle": 420,
+    "SatDir": 0,
+    "display_angle": 42.0
+  },
+  {
+    "SatName": "AzerSpace 1",
+    "SatIndex": 21,
+    "SatAngle": 460,
+    "SatDir": 0,
+    "display_angle": 46.0
+  },
+  {
+    "SatName": "Yahsat 1A",
+    "SatIndex": 22,
+    "SatAngle": 525,
+    "SatDir": 0,
+    "display_angle": 52.5
+  },
+  {
+    "SatName": "Express AM22",
+    "SatIndex": 23,
+    "SatAngle": 530,
+    "SatDir": 0,
+    "display_angle": 53.0
+  },
+  {
+    "SatName": "NSS 12",
+    "SatIndex": 24,
+    "SatAngle": 570,
+    "SatDir": 0,
+    "display_angle": 57.0
+  },
+  {
+    "SatName": "Intelsat 902",
+    "SatIndex": 25,
+    "SatAngle": 620,
+    "SatDir": 0,
+    "display_angle": 62.0
+  },
+  {
+    "SatName": "Intelsat 20",
+    "SatIndex": 26,
+    "SatAngle": 685,
+    "SatDir": 0,
+    "display_angle": 68.5
+  },
+  {
+    "SatName": "Eutelsat 70B",
+    "SatIndex": 27,
+    "SatAngle": 705,
+    "SatDir": 0,
+    "display_angle": 70.5
+  },
+  {
+    "SatName": "ABS 1",
+    "SatIndex": 28,
+    "SatAngle": 750,
+    "SatDir": 0,
+    "display_angle": 75.0
+  },
+  {
+    "SatName": "Thaicom 5",
+    "SatIndex": 29,
+    "SatAngle": 785,
+    "SatDir": 0,
+    "display_angle": 78.5
+  },
+  {
+    "SatName": "Express AM2",
+    "SatIndex": 30,
+    "SatAngle": 800,
+    "SatDir": 0,
+    "display_angle": 80.0
+  },
+  {
+    "SatName": "Astra 2",
+    "SatIndex": 31,
+    "SatAngle": 282,
+    "SatDir": 0,
+    "display_angle": 28.2
+  },
+  {
+    "SatName": "Eutelsat 33A",
+    "SatIndex": 32,
+    "SatAngle": 330,
+    "SatDir": 0,
+    "display_angle": 33.0
+  },
+  {
+    "SatName": "C_Paksat 1R",
+    "SatIndex": 33,
+    "SatAngle": 380,
+    "SatDir": 0,
+    "display_angle": 38.0
+  },
+  {
+    "SatName": "Intelsat 12",
+    "SatIndex": 34,
+    "SatAngle": 450,
+    "SatDir": 0,
+    "display_angle": 45.0
+  },
+  {
+    "SatName": "C_AzerSpace 1",
+    "SatIndex": 35,
+    "SatAngle": 460,
+    "SatDir": 0,
+    "display_angle": 46.0
+  },
+  {
+    "SatName": "C_Yamal 202",
+    "SatIndex": 36,
+    "SatAngle": 490,
+    "SatDir": 0,
+    "display_angle": 49.0
+  },
+  {
+    "SatName": "Belintersat 1",
+    "SatIndex": 37,
+    "SatAngle": 515,
+    "SatDir": 0,
+    "display_angle": 51.5
+  },
+  {
+    "SatName": "Bonum 1",
+    "SatIndex": 38,
+    "SatAngle": 560,
+    "SatDir": 0,
+    "display_angle": 56.0
+  },
+  {
+    "SatName": "C_NSS 12",
+    "SatIndex": 39,
+    "SatAngle": 570,
+    "SatDir": 0,
+    "display_angle": 57.0
+  },
+  {
+    "SatName": "C_Intelsat 902",
+    "SatIndex": 40,
+    "SatAngle": 620,
+    "SatDir": 0,
+    "display_angle": 62.0
+  },
+  {
+    "SatName": "C_Intelsat 906",
+    "SatIndex": 41,
+    "SatAngle": 642,
+    "SatDir": 0,
+    "display_angle": 64.2
+  },
+  {
+    "SatName": "C_Intelsat 20",
+    "SatIndex": 42,
+    "SatAngle": 685,
+    "SatDir": 0,
+    "display_angle": 68.5
+  },
+  {
+    "SatName": "Insat 3C/4CR",
+    "SatIndex": 43,
+    "SatAngle": 740,
+    "SatDir": 0,
+    "display_angle": 74.0
+  },
+  {
+    "SatName": "C_Insat 3C/4CR",
+    "SatIndex": 44,
+    "SatAngle": 740,
+    "SatDir": 0,
+    "display_angle": 74.0
+  },
+  {
+    "SatName": "C_Apstar 2R",
+    "SatIndex": 45,
+    "SatAngle": 765,
+    "SatDir": 0,
+    "display_angle": 76.5
+  },
+  {
+    "SatName": "Intelsat 15",
+    "SatIndex": 46,
+    "SatAngle": 852,
+    "SatDir": 0,
+    "display_angle": 85.2
+  },
+  {
+    "SatName": "ST 2",
+    "SatIndex": 47,
+    "SatAngle": 880,
+    "SatDir": 0,
+    "display_angle": 88.0
+  },
+  {
+    "SatName": "Yamal 201",
+    "SatIndex": 48,
+    "SatAngle": 900,
+    "SatDir": 0,
+    "display_angle": 90.0
+  },
+  {
+    "SatName": "C_Yamal 201",
+    "SatIndex": 49,
+    "SatAngle": 900,
+    "SatDir": 0,
+    "display_angle": 90.0
+  },
+  {
+    "SatName": "Measat 3/3a",
+    "SatIndex": 50,
+    "SatAngle": 915,
+    "SatDir": 0,
+    "display_angle": 91.5
+  },
+  {
+    "SatName": "C_Measat 3/3a",
+    "SatIndex": 51,
+    "SatAngle": 915,
+    "SatDir": 0,
+    "display_angle": 91.5
+  },
+  {
+    "SatName": "Insat 3A/4B",
+    "SatIndex": 52,
+    "SatAngle": 935,
+    "SatDir": 0,
+    "display_angle": 93.5
+  },
+  {
+    "SatName": "NSS 6",
+    "SatIndex": 53,
+    "SatAngle": 950,
+    "SatDir": 0,
+    "display_angle": 95.0
+  },
+  {
+    "SatName": "AsiaSat 5",
+    "SatIndex": 54,
+    "SatAngle": 1005,
+    "SatDir": 0,
+    "display_angle": 100.5
+  },
+  {
+    "SatName": "C_AsiaSat 5",
+    "SatIndex": 55,
+    "SatAngle": 1005,
+    "SatDir": 0,
+    "display_angle": 100.5
+  },
+  {
+    "SatName": "C_NSS 11",
+    "SatIndex": 56,
+    "SatAngle": 1082,
+    "SatDir": 0,
+    "display_angle": 108.2
+  },
+  {
+    "SatName": "C_ChinaSat 10",
+    "SatIndex": 57,
+    "SatAngle": 1105,
+    "SatDir": 0,
+    "display_angle": 110.5
+  },
+  {
+    "SatName": "Koreasat 5",
+    "SatIndex": 58,
+    "SatAngle": 1130,
+    "SatDir": 0,
+    "display_angle": 113.0
+  },
+  {
+    "SatName": "C_ChinaSat 6B",
+    "SatIndex": 59,
+    "SatAngle": 1155,
+    "SatDir": 0,
+    "display_angle": 115.5
+  },
+  {
+    "SatName": "Koreasat 6",
+    "SatIndex": 60,
+    "SatAngle": 1160,
+    "SatDir": 0,
+    "display_angle": 116.0
+  },
+  {
+    "SatName": "AsiaSat 4",
+    "SatIndex": 61,
+    "SatAngle": 1222,
+    "SatDir": 0,
+    "display_angle": 122.2
+  },
+  {
+    "SatName": "C_AsiaSat 4",
+    "SatIndex": 62,
+    "SatAngle": 1222,
+    "SatDir": 0,
+    "display_angle": 122.2
+  },
+  {
+    "SatName": "JCSAT 4A",
+    "SatIndex": 63,
+    "SatAngle": 1240,
+    "SatDir": 0,
+    "display_angle": 124.0
+  },
+  {
+    "SatName": "JCSAT 3A",
+    "SatIndex": 64,
+    "SatAngle": 1280,
+    "SatDir": 0,
+    "display_angle": 128.0
+  },
+  {
+    "SatName": "C_Vinasat1/JCSA",
+    "SatIndex": 65,
+    "SatAngle": 1320,
+    "SatDir": 0,
+    "display_angle": 132.0
+  },
+  {
+    "SatName": "C_Apstar 6",
+    "SatIndex": 66,
+    "SatAngle": 1340,
+    "SatDir": 0,
+    "display_angle": 134.0
+  },
+  {
+    "SatName": "Express AM3",
+    "SatIndex": 67,
+    "SatAngle": 1400,
+    "SatDir": 0,
+    "display_angle": 140.0
+  },
+  {
+    "SatName": "Superbird C2",
+    "SatIndex": 68,
+    "SatAngle": 1440,
+    "SatDir": 0,
+    "display_angle": 144.0
+  },
+  {
+    "SatName": "Optus D2",
+    "SatIndex": 69,
+    "SatAngle": 1520,
+    "SatDir": 0,
+    "display_angle": 152.0
+  },
+  {
+    "SatName": "C_JCSAT 2A",
+    "SatIndex": 70,
+    "SatAngle": 1540,
+    "SatDir": 0,
+    "display_angle": 154.0
+  },
+  {
+    "SatName": "Optus C1/D3",
+    "SatIndex": 71,
+    "SatAngle": 1560,
+    "SatDir": 0,
+    "display_angle": 156.0
+  },
+  {
+    "SatName": "Optus D1",
+    "SatIndex": 72,
+    "SatAngle": 1600,
+    "SatDir": 0,
+    "display_angle": 160.0
+  },
+  {
+    "SatName": "Superbird B2",
+    "SatIndex": 73,
+    "SatAngle": 1620,
+    "SatDir": 0,
+    "display_angle": 162.0
+  },
+  {
+    "SatName": "Intelsat 19",
+    "SatIndex": 74,
+    "SatAngle": 1660,
+    "SatDir": 0,
+    "display_angle": 166.0
+  },
+  {
+    "SatName": "C_Intelsat 19",
+    "SatIndex": 75,
+    "SatAngle": 1660,
+    "SatDir": 0,
+    "display_angle": 166.0
+  },
+  {
+    "SatName": "GE 23",
+    "SatIndex": 76,
+    "SatAngle": 1720,
+    "SatDir": 0,
+    "display_angle": 172.0
+  },
+  {
+    "SatName": "C_GE 23",
+    "SatIndex": 77,
+    "SatAngle": 1720,
+    "SatDir": 0,
+    "display_angle": 172.0
+  },
+  {
+    "SatName": "Intelsat 18",
+    "SatIndex": 78,
+    "SatAngle": 1800,
+    "SatDir": 1,
+    "display_angle": 180.0
+  },
+  {
+    "SatName": "C_Intelsat 18",
+    "SatIndex": 79,
+    "SatAngle": 1800,
+    "SatDir": 1,
+    "display_angle": 180.0
+  },
+  {
+    "SatName": "C_NSS 9",
+    "SatIndex": 80,
+    "SatAngle": 1770,
+    "SatDir": 1,
+    "display_angle": 177.0
+  },
+  {
+    "SatName": "Intelsat 14",
+    "SatIndex": 81,
+    "SatAngle": 450,
+    "SatDir": 1,
+    "display_angle": 45.0
+  },
+  {
+    "SatName": "Intelsat 11",
+    "SatIndex": 82,
+    "SatAngle": 431,
+    "SatDir": 1,
+    "display_angle": 43.1
+  },
+  {
+    "SatName": "SES 6",
+    "SatIndex": 83,
+    "SatAngle": 405,
+    "SatDir": 1,
+    "display_angle": 40.5
+  },
+  {
+    "SatName": "Hispasat",
+    "SatIndex": 84,
+    "SatAngle": 300,
+    "SatDir": 1,
+    "display_angle": 30.0
+  },
+  {
+    "SatName": "Intelsat 907",
+    "SatIndex": 85,
+    "SatAngle": 275,
+    "SatDir": 1,
+    "display_angle": 27.5
+  },
+  {
+    "SatName": "Intelsat 905",
+    "SatIndex": 86,
+    "SatAngle": 245,
+    "SatDir": 1,
+    "display_angle": 24.5
+  },
+  {
+    "SatName": "SES 4",
+    "SatIndex": 87,
+    "SatAngle": 220,
+    "SatDir": 1,
+    "display_angle": 22.0
+  },
+  {
+    "SatName": "C_Intelsat 901",
+    "SatIndex": 88,
+    "SatAngle": 180,
+    "SatDir": 1,
+    "display_angle": 18.0
+  },
+  {
+    "SatName": "Telstar 12",
+    "SatIndex": 89,
+    "SatAngle": 150,
+    "SatDir": 1,
+    "display_angle": 15.0
+  },
+  {
+    "SatName": "Express AM44",
+    "SatIndex": 90,
+    "SatAngle": 110,
+    "SatDir": 1,
+    "display_angle": 11.0
+  },
+  {
+    "SatName": "Eutelsat 5",
+    "SatIndex": 91,
+    "SatAngle": 50,
+    "SatDir": 1,
+    "display_angle": 5.0
+  },
+  {
+    "SatName": "C_AsiaSat 7",
+    "SatIndex": 92,
+    "SatAngle": 1055,
+    "SatDir": 0,
+    "display_angle": 105.5
+  },
+  {
+    "SatName": "Telstar 18",
+    "SatIndex": 93,
+    "SatAngle": 1380,
+    "SatDir": 0,
+    "display_angle": 138.0
+  },
+  {
+    "SatName": "Vinasat1/JCSAT5",
+    "SatIndex": 94,
+    "SatAngle": 1320,
+    "SatDir": 0,
+    "display_angle": 132.0
+  },
+  {
+    "SatName": "Ku_NEW SAT",
+    "SatIndex": 95,
+    "SatAngle": 10,
+    "SatDir": 1,
+    "display_angle": 1.0
+  }
+]
